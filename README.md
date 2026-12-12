@@ -13,7 +13,7 @@ Choose **Try two taps** to zoom out from the browser to the MacBook. Double-tap 
 ## Before you start
 
 - You need a compatible Apple silicon MacBook running macOS 14 or later. Sensor availability can vary. Tested on a MacBook Pro with M1 Pro.
-- The 14-day trial starts at first launch. No card is required. After the trial, preview remains free. A [one-time license](https://macpalmpro.github.io/#premium) enables real actions on one Mac ($9.99 USD) or up to three Macs ($24.99 USD). Polar sends a key by email. Enter it in Settings → License.
+- The 14-day trial starts at first launch. No card is required. After the trial, preview remains free. A [one-time license](https://macpalmpro.github.io/#premium) enables real actions on one Mac ($9.99 USD) or up to three Macs ($24.99 USD). Select **Access purchase** in your Polar order confirmation email. Copy your MacPalm Pro key from the customer portal and paste it into Settings → License.
 - Open Live Signal and calibrate both sides on the surface where you normally work. Keep real actions off while testing recognition. Start with two light taps on one side.
 - Choose a preset or create a gesture, select an action, then enable execution. Some actions require Accessibility permission. Motion processing runs locally without microphone access. Trackpad edge gestures are experimental.
 
