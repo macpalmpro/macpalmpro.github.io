@@ -1,6 +1,6 @@
 cask "macpalm-pro" do
-  version "1.0.4"
-  sha256 "9accae5a3f313c9f0e7d8491c13862aadcb600e646c25ed41fea42576b5c15ec"
+  version "1.0.5"
+  sha256 "1f9e6325f09f94317af1a9e5526429ebfa5d7dfce22cc1518b3b642a603e4f6f"
 
   url "https://github.com/macpalmpro/macpalmpro.github.io/releases/download/v#{version}/MacPalm-Pro-#{version}.dmg"
   name "MacPalm Pro"
