@@ -1,1 +1,1 @@
-window.release = {"ready": true, "version": "1.0.3", "download": "https://github.com/macpalmpro/macpalmpro.github.io/releases/download/v1.0.3/MacPalm-Pro.zip"};
+window.release = {"ready": true, "version": "1.0.4", "download": "https://github.com/macpalmpro/macpalmpro.github.io/releases/download/v1.0.4/MacPalm-Pro-1.0.4.dmg", "single": "https://buy.polar.sh/polar_cl_jFPOW0nAGaFvEj9yIgCXkTEpvC5snUj1sM1zg4V9v1i", "multi": "https://buy.polar.sh/polar_cl_EFaZL2cbQhDSAXSQ6s0WsylinfSbCHuvffYcq1dOode"};

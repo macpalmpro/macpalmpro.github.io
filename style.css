@@ -546,6 +546,7 @@ dialog[open]{animation:appear .28s var(--ease)}
 .offers a{background:#6442d3}
 .offers a span{color:white}
 .offers a:hover{background:#7854e7}
+#premium small:not(:empty){max-width:360px;margin:0 auto 16px}
 #returnPlans{color:#d8c9ff}
 #returnPlans:hover{text-decoration:underline}
 @media(max-width:600px){
@@ -560,7 +561,8 @@ dialog[open]{animation:appear .28s var(--ease)}
  .plans p,.plans a{grid-column:1/-1}
  .plans p{padding:0 0 5px}
  .plans a{font-size:15px;min-height:42px}
- .offers>*{padding:16px}
+ .offers>*{padding:14px;gap:7px;font-size:16px}
+ .offers span{font-size:14px}
 }
 @media(max-height:720px){
  #download{padding-block:14px}

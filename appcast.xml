@@ -5,11 +5,11 @@
     <link>https://macpalmpro.github.io/</link>
     <description>MacPalm Pro software updates</description>
     <item>
-      <title>MacPalm Pro 1.0.3</title>
-      <sparkle:version>103</sparkle:version>
-      <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
+      <title>MacPalm Pro 1.0.4</title>
+      <sparkle:version>104</sparkle:version>
+      <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/macpalmpro/macpalmpro.github.io/releases/download/v1.0.3/MacPalm-Pro.zip" type="application/octet-stream" length="5771188" sparkle:edSignature="UeTySi35sOkFEOFbUCEfWBgqGq8JFOXU94TU/gV1jurSES+15lwRn5ue2Dv/ENB303cTLCQ9tm8b1kkL2sF8BA==" />
+      <enclosure url="https://github.com/macpalmpro/macpalmpro.github.io/releases/download/v1.0.4/MacPalm-Pro-1.0.4.dmg" type="application/octet-stream" length="7459793" sparkle:edSignature="M2F771ivAmlRZ9Zr3cpw8uPh/UQU2M16gaC9DinSwqhQMfa4rirnsOTPPaUzVJY8SZM1CPNzB9VPE1JAlmEUDA==" />
     </item>
   </channel>
 </rss>

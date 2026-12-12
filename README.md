@@ -4,7 +4,7 @@
 
 Tap the metal on either side of your MacBook’s trackpad to run a shortcut. Pick the side, the timing and the action. A double tap on the left can switch desktops. Two on the right can open Notes and Calendar in sequence.
 
-[Try the interactive demo](https://macpalmpro.github.io/) · [Download for Mac](https://github.com/macpalmpro/macpalmpro.github.io/releases/latest/download/MacPalm-Pro.zip) · [Setup and privacy](https://macpalmpro.github.io/guide.html) · [Türkçe](https://macpalmpro.github.io/tr.html)
+[Try the interactive demo](https://macpalmpro.github.io/) · [Download for Mac](https://macpalmpro.github.io/#download) · [Setup and privacy](https://macpalmpro.github.io/guide.html) · [Türkçe](https://macpalmpro.github.io/tr.html)
 
 ## Try the browser demo
 
@@ -13,13 +13,13 @@ Choose **Try two taps** to zoom out from the browser to the MacBook. Double-tap 
 ## Before you start
 
 - You need a compatible Apple silicon MacBook running macOS 14 or later. Sensor availability can vary. Tested on a MacBook Pro with M1 Pro.
-- The 14-day trial starts at first launch. No card is required. This preview has no purchase option. When the trial ends, gestures can still be previewed. Real actions require a licensed build.
+- The 14-day trial starts at first launch. No card is required. After the trial, preview remains free. A [one-time license](https://macpalmpro.github.io/#premium) enables real actions on one Mac ($9.99 USD) or up to three Macs ($24.99 USD). Polar sends a key by email. Enter it in Settings → License.
 - Open Live Signal and calibrate both sides on the surface where you normally work. Keep real actions off while testing recognition. Start with two light taps on one side.
 - Choose a preset or create a gesture, select an action, then enable execution. Some actions require Accessibility permission. Motion processing runs locally without microphone access. Trackpad edge gestures are experimental.
 
 ## Install
 
-Unzip the [signed and notarized release](https://github.com/macpalmpro/macpalmpro.github.io/releases) and move MacPalm Pro to Applications. You can also use this repository as a Homebrew tap.
+Open the [signed and notarized DMG](https://github.com/macpalmpro/macpalmpro.github.io/releases/latest) and drag MacPalm Pro to Applications. The trial and Premium share one installer. You can also use this repository as a Homebrew tap.
 
 ```sh
 brew tap macpalmpro/apps https://github.com/macpalmpro/macpalmpro.github.io.git
