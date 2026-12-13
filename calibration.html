@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How a MacBook tells left taps from right taps · MacPalm Pro</title><meta name="description" content="A tap on the left made the shortcut on the right fire. The whole MacBook vibrates when you tap either palm rest. How can an app tell which side you touched?">
+<meta name="theme-color" content="#0b0c13">
+<link rel="canonical" href="https://macpalmpro.github.io/calibration.html"><link rel="alternate" hreflang="en" href="https://macpalmpro.github.io/calibration.html"><link rel="alternate" hreflang="tr" href="https://macpalmpro.github.io/calibration-tr.html">
+<link rel="alternate" hreflang="x-default" href="https://macpalmpro.github.io/calibration.html">
+<meta property="og:type" content="website"><meta property="og:url" content="https://macpalmpro.github.io/calibration.html"><meta property="og:title" content="How a MacBook tells left taps from right taps · MacPalm Pro">
+<meta property="og:description" content="A tap on the left made the shortcut on the right fire. The whole MacBook vibrates when you tap either palm rest. How can an app tell which side you touched?"><meta property="og:image" content="https://macpalmpro.github.io/images/en-share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png" type="image/png"><link rel="stylesheet" href="style.css?v=7">
+</head>
+<body class="calibration"><header class="shell">
+<a class="brand" href="./"><img src="icon.png" alt="" width="40" height="40">MacPalm Pro</a>
+<nav aria-label="Main"><a href="./#demo">Demo</a><a href="guide.html">Guide</a><a href="./#faq">FAQ</a>
+<div class="langs"><span>EN</span><i></i><a lang="tr" hreflang="tr" href="calibration-tr.html" aria-label="Türkçe">TR</a></div><a class="btn mini light" href="./#download">Download</a></nav>
+</header><main class="doc"><article>
+<p><time datetime="2026-12-13">December 13, 2026</time> · MacPalm Pro 1.0.5</p>
+<h1>How a MacBook tells left taps from right taps</h1><p>A tap on the left made the shortcut on the right fire. The whole MacBook vibrates when you tap either palm rest. How can an app tell which side you touched?</p>
+<a href="./#try" class="btn light">Try the tap simulator</a>
+<p>Press F twice for the left side or J twice for the right. The browser simulates the gesture. To check your sensors, use Live Signal in the Mac app.</p>
+<h2>One tap can leave several peaks</h2>
+<p>MacPalm Pro reads motion locally, without the microphone. The first impact produces a spike, followed by smaller peaks as the vibration fades. Counting every peak could turn one tap into a double tap.</p>
+<p>The detector waits at least 105 milliseconds between hits. It also waits for the previous vibration to fade below a threshold that adapts to background movement. Once a hit is detected, the app examines the motion around it for clues about direction.</p>
+<h2>Why six taps on each side?</h2>
+<p>Put the MacBook where you normally work. Tap the metal to the left of the trackpad six times, about a second apart. Repeat on the right. The app gives the most weight to measurements that stay consistent on one side and change when you switch sides.</p>
+<a href="images/en-calibrate.webp"><img src="images/en-calibrate.webp" width="2120" height="1520" alt="Left and right calibration in MacPalm Pro" loading="lazy"></a>
+<p>Each of the twelve taps takes a turn as a test case. The app builds a direction model from the other eleven, then tries to identify the missing tap. It needs at least five correct predictions per side and at most one wrong-side prediction in total.</p>
+<p>That checks consistency in this position. Moving from a desk to a stand can change the signal. If the sides get mixed up again, recalibrate on the new surface.</p>
+<h2>What happens if the side is unclear?</h2>
+<p>An uncertain tap can count toward a gesture that accepts either side. It cannot satisfy a step that specifically calls for a left or right tap. Leave actions off and try both sides in preview before assigning a shortcut.</p>
+<p>We tested on a MacBook Pro with M1 Pro. Sensor access varies by model and macOS version. You’ll need a compatible Apple silicon MacBook with macOS 14 or later.</p>
+<p><a href="guide.html#assign">Assign your first shortcut →</a></p>
+</article></main>
+<footer class="shell"><small>© 2026 MacPalm Pro</small><div class="footlinks">
+<a href="guide.html#permissions">Permissions</a>
+<a href="guide.html#privacy">Privacy</a>
+<a href="guide.html#license">License</a>
+<a href="https://github.com/macpalmpro/macpalmpro.github.io/releases">Releases</a>
+<a href="guide.html#press">Press</a><a href="mailto:macpalmpro@tikistudios.io">Support</a></div></footer></body></html>
