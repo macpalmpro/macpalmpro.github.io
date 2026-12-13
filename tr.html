@@ -102,20 +102,26 @@
 <dialog id="download" aria-labelledby="planTitle"><button class="dismiss" aria-label="Kapat"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
 <img class="plan-icon" src="icon.png" alt="">
 <section id="compare">
-<h2 id="planTitle">Sürümünü seç</h2>
-<p>MacPalm Pro 1.0.5 · macOS 14+ · Uyumlu Apple çipli MacBook’lar</p>
+<h2 id="planTitle">Free ve Premium</h2>
+<p>Tüm özellikleri 14 gün ücretsiz dene. Kart gerekmez.</p>
 <div class="plans">
-<div><h3>Free</h3><strong>14 gün tam kullanım</strong>
-<p>Kısayollarını ve iş akışlarını dene. Süre bitince hareketleri önizlemeye devam et.</p>
-<a href="https://github.com/macpalmpro/macpalmpro.github.io/releases/download/v1.0.5/MacPalm-Pro-1.0.5.dmg" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>DMG’yi ücretsiz indir</a></div>
-<div><h3>Premium</h3><strong>Tek ödeme · 9,99 $’dan itibaren</strong>
-<p>Bir veya üç Mac için lisans al. Denemeden sonra da kısayolların ve iş akışların çalışsın.</p>
-<a href="#premium">Premium’u incele<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></a></div>
+<table aria-labelledby="planTitle">
+<thead><tr><th scope="col">Özellikler</th><th scope="col">Free</th><th scope="col">Premium</th></tr></thead>
+<tbody>
+<tr class="execution"><th scope="row">Kısayol ve iş akışı çalıştırma</th><td>İlk 14 gün</td><td>Süresiz</td></tr>
+<tr><th scope="row">Önizleme</th><td><span class="included" role="img" aria-label="Dahil"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12l4 4L19 6"/></svg></span></td><td><span class="included" role="img" aria-label="Dahil"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12l4 4L19 6"/></svg></span></td></tr><tr><th scope="row">Hareketleri düzenleme</th><td><span class="included" role="img" aria-label="Dahil"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12l4 4L19 6"/></svg></span></td><td><span class="included" role="img" aria-label="Dahil"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12l4 4L19 6"/></svg></span></td></tr><tr><th scope="row">Güncellemeler</th><td><span class="included" role="img" aria-label="Dahil"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12l4 4L19 6"/></svg></span></td><td><span class="included" role="img" aria-label="Dahil"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12l4 4L19 6"/></svg></span></td></tr>
+</tbody>
+</table>
+<p class="after-trial">Atamaların saklı kalır. 14 gün sonra Free, vuruşunla eşleşen eylemi gösterir. Premium o eylemi çalıştırır.</p>
+<div class="plan-actions">
+<div><a href="https://github.com/macpalmpro/macpalmpro.github.io/releases/download/v1.0.5/MacPalm-Pro-1.0.5.dmg" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Ücretsiz indir</a><small>MacPalm Pro 1.0.5 · DMG</small></div>
+<div><a href="#premium">Premium’u incele<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></a><small>9,99 $’dan itibaren · Tek ödeme</small></div>
 </div>
-<small>Ücretsiz deneme ilk açılışta başlar. Kart gerekmez, otomatik yenileme yoktur.</small>
+</div>
+<small>macOS 14+ · Uyumlu Apple çipli MacBook’lar</small>
 </section>
 <section id="premium" hidden>
-<button id="toPlans" aria-label="Sürümünü seç"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><h2 id="buyTitle">Premium satın al</h2>
+<button id="toPlans" aria-label="Free ve Premium"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><h2 id="buyTitle">Premium satın al</h2>
 <p>Tek seferlik ödeme USD cinsindendir. Polar e-postasındaki “Access purchase” düğmesiyle portalı açıp anahtarını kopyala.</p><div class="offers"><a href="https://buy.polar.sh/polar_cl_jFPOW0nAGaFvEj9yIgCXkTEpvC5snUj1sM1zg4V9v1i"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 4h16v13H4z M9 20h6 M12 17v3"/></svg><strong>1 Mac</strong><span>9,99 $ · Polar ↗</span></a><a href="https://buy.polar.sh/polar_cl_EFaZL2cbQhDSAXSQ6s0WsylinfSbCHuvffYcq1dOode"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 4h16v13H4z M9 20h6 M12 17v3"/></svg><strong>3 Mac</strong><span>24,99 $ · Polar ↗</span></a></div><small>Satın almadan önce Mac’inde dene. Ödeme ekranında mağazamız agentisland olarak görünür.</small>
 <button id="returnPlans">Sürümleri karşılaştır</button>
 </section></dialog>

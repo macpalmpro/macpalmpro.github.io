@@ -102,20 +102,26 @@
 <dialog id="download" aria-labelledby="planTitle"><button class="dismiss" aria-label="Close"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
 <img class="plan-icon" src="icon.png" alt="">
 <section id="compare">
-<h2 id="planTitle">Choose your version</h2>
-<p>MacPalm Pro 1.0.5 · macOS 14+ · Compatible Apple silicon MacBooks</p>
+<h2 id="planTitle">Free vs. Premium</h2>
+<p>Try every feature for 14 days. No card required.</p>
 <div class="plans">
-<div><h3>Free</h3><strong>14-day trial</strong>
-<p>Try all actions for 14 days. Keep previewing gestures after the trial.</p>
-<a href="https://github.com/macpalmpro/macpalmpro.github.io/releases/download/v1.0.5/MacPalm-Pro-1.0.5.dmg" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Free DMG download</a></div>
-<div><h3>Premium</h3><strong>From $9.99 · One time</strong>
-<p>Activate on one or three Macs. Keep running actions after your trial ends.</p>
-<a href="#premium">View Premium<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></a></div>
+<table aria-labelledby="planTitle">
+<thead><tr><th scope="col">Features</th><th scope="col">Free</th><th scope="col">Premium</th></tr></thead>
+<tbody>
+<tr class="execution"><th scope="row">Run shortcuts and workflows</th><td>First 14 days</td><td>No time limit</td></tr>
+<tr><th scope="row">Preview gestures</th><td><span class="included" role="img" aria-label="Included"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12l4 4L19 6"/></svg></span></td><td><span class="included" role="img" aria-label="Included"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12l4 4L19 6"/></svg></span></td></tr><tr><th scope="row">Edit gestures</th><td><span class="included" role="img" aria-label="Included"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12l4 4L19 6"/></svg></span></td><td><span class="included" role="img" aria-label="Included"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12l4 4L19 6"/></svg></span></td></tr><tr><th scope="row">Updates</th><td><span class="included" role="img" aria-label="Included"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12l4 4L19 6"/></svg></span></td><td><span class="included" role="img" aria-label="Included"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12l4 4L19 6"/></svg></span></td></tr>
+</tbody>
+</table>
+<p class="after-trial">Your gestures stay saved. After day 14, Free shows which action a tap would trigger. Premium runs it.</p>
+<div class="plan-actions">
+<div><a href="https://github.com/macpalmpro/macpalmpro.github.io/releases/download/v1.0.5/MacPalm-Pro-1.0.5.dmg" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Download free</a><small>MacPalm Pro 1.0.5 · DMG</small></div>
+<div><a href="#premium">View Premium<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></a><small>From $9.99 · One-time purchase</small></div>
 </div>
-<small>The free trial starts at first launch. No credit card or auto-renewal.</small>
+</div>
+<small>macOS 14+ · Compatible Apple silicon MacBooks</small>
 </section>
 <section id="premium" hidden>
-<button id="toPlans" aria-label="Choose your version"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><h2 id="buyTitle">Get Premium</h2>
+<button id="toPlans" aria-label="Free vs. Premium"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><h2 id="buyTitle">Get Premium</h2>
 <p>One-time payment in USD. Select “Access purchase” in your Polar email to copy your key from the customer portal.</p><div class="offers"><a href="https://buy.polar.sh/polar_cl_jFPOW0nAGaFvEj9yIgCXkTEpvC5snUj1sM1zg4V9v1i"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 4h16v13H4z M9 20h6 M12 17v3"/></svg><strong>1 Mac</strong><span>$9.99 · Polar ↗</span></a><a href="https://buy.polar.sh/polar_cl_EFaZL2cbQhDSAXSQ6s0WsylinfSbCHuvffYcq1dOode"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 4h16v13H4z M9 20h6 M12 17v3"/></svg><strong>3 Mac</strong><span>$24.99 · Polar ↗</span></a></div><small>Try your Mac first. The checkout lists our store as agentisland.</small>
 <button id="returnPlans">Compare versions</button>
 </section></dialog>
