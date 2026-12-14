@@ -153,6 +153,7 @@ editor.querySelector('form').onsubmit=event=>{
   event.preventDefault()
   rules[editing]={seq:draft.slice(),action:choose.selectedIndex}
   refreshRules()
+  window.mpCount?.('edit')
   editor.close()
   display(tr?'Hazır':'Ready',order(draft),2300)
   pads[editing].focus({preventScroll:true})
@@ -191,6 +192,7 @@ sound.onclick=()=>{
 function tap(i){
   if(demo.inert||editor.open)return
   note(i)
+  window.mpCount?.('tap')
   if(!motion.matches){
     const ring=pads[i].querySelector('i')
     ring.getAnimations().forEach(a=>a.cancel())
@@ -202,6 +204,7 @@ function tap(i){
   if(progress.length===seq.length){
     progress=[]
     display(effects[action][0],run(action),2300)
+    window.mpCount?.('gesture')
   }else{
     const next=seq[progress.length]
     display(next===i?(tr?'Bir kez daha':'Tap again'):(tr?'Şimdi '+side[next]:side[next]+' next'),progress.length+' / '+seq.length,1300)
@@ -253,8 +256,9 @@ video.ontimeupdate=()=>{
 }
 video.onended=()=>{
   if(clip!==null&&clip+1<steps.length&&cinema.open)playFilm(clip+1)
-  else finale.hidden=false
+  else {finale.hidden=false;if(clip===null)window.mpCount?.('film_end')}
 }
+video.onplaying=()=>window.mpCount?.('film')
 video.onplay=()=>{finale.hidden=true;revealTools()}
 one('#replay').onclick=()=>playFilm()
 
@@ -366,6 +370,7 @@ function compare(premium){
   if(!plans.open)plans.showModal()
   else plans.querySelector('.dismiss').focus({preventScroll:true})
   plans.scrollTop=0
+  window.mpCount?.(premium?'premium':'compare')
 }
 // This animation uses only the site icon. The ZIP belongs to the Free link alone.
 function launch(from){
@@ -409,7 +414,10 @@ function pane(page){
     else el.removeAttribute('aria-current')
   })
   browserPane.scrollTop=0
-  if(trying)pads[0].focus({preventScroll:true})
+  if(trying){
+    pads[0].focus({preventScroll:true})
+    window.mpCount?.('demo')
+  }else if(area==='guide')window.mpCount?.('guide')
 }
 function route(page,from){
   const overlay=overlays.includes(page)
